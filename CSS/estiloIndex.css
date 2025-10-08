@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+
+    font-family: "Inconsolata", monospace;
+}
+
+
+
+header{
+    background-color:whitesmoke;
+    height: 12h;
+
+    display: grid;
+    grid-template-columns: 30% 70%;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+#logo{
+    height: 12vh;
+    /*background-color: whitesmoke;*/
+    align-content: center;
+    text-align: center;
+}
+
+#logo img{
+    width: 10vw;
+    height: 100%;
+}
+
+nav{
+    height: 12vh;
+    /*background-color: whitesmoke;*/
+    text-align: end;
+    align-content: center;
+    height: 100%;
+    padding-right: 15%;
+
+   
+}
+
+nav a{
+    padding: 5px;
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover{
+    background-color: rgb(120, 171, 26);
+    color: whitesmoke;
+    border-radius: 25px;
+
+    padding: 10px;
+}
+
+#contenido{
+    /*background-color: blue;*/
+    height: 88vh;
+}
+
+#titulo_pagina{
+    /*background-color: palegreen;*/
+    background-image: url('../ASSETS/fondo_bosque5.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    margin: 0 auto;
+    height: 100%;
+    align-content: center;
+}
+#titulo{
+    background-color: rgba(150, 146, 146, 0.283);
+    backdrop-filter: blur(1px);
+
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    align-content: center;
+    font-size: 25vh;
+    color: whitesmoke;
+
+    font-family: "Hanalei", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+    text-shadow: 3px 3px 5px #000000;
+}
+
+
+#contenedor_informacion{
+    background-color: whitesmoke;
+}
+
+#imagenes_pandas{
+    /*background-color: blue;*/
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-content: center;
+
+    text-align: center;
+    padding: 30px;
+}
+
+.circulo{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden; 
+    
+    margin: 0 auto;
+    box-shadow: 4px 4px 9px black;
+}
+.circulo img {
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.circulo :hover{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+footer{
+    background-color: black;
+    height:40vh;
+    text-align: center;
+    align-content:end;
+}
+
+footer p{
+    /*background-color: rgb(120, 171, 26);*/
+    height: 10vh;
+    margin-top: 60px;
+    align-content: center;
+    color: #f5f5f5;
+
+    font-size: 20px;
+}
+
+#redes_sociales{
+    /*background-color: aqua;*/
+    width: 30vw;
+    height: auto;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 100px;
+
+    display: flex;
+}
+
+#redes_sociales a{
+    width: 100%;
+    text-decoration: none;
+    /*background-color: aquamarine;*/
+    padding: 5px;
+
+    text-decoration: none;
+}
+
+#redes_sociales a :hover{
+    transform: scale(1.2);
+}
+
+
+#redes_sociales a img{
+    width: 50px;
+    align-content: center;
+}
